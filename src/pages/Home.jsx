@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import CodeBlock from '../components/CodeBlock.jsx'
 import PrinterHero from '../components/PrinterHero.jsx'
+import VideoEmbed from '../components/VideoEmbed.jsx'
 
 const FEATURES = [
   { glyph: '$_', title: 'One command, no setup', body: 'Run it from inside any project folder. No flags, no config file, no arguments required to get a clean dump.' },
@@ -76,6 +77,17 @@ export default function Home() {
           <CodeBlock label="raise the size limit">make-folder-txt --skip-large 5MB</CodeBlock>
           <CodeBlock label="split by folder">make-folder-txt --split-method folder</CodeBlock>
         </div>
+      </section>
+
+      <div className="perforation" />
+
+      <section className="wrap block">
+        <div className="section-head">
+          <div className="eyebrow">Watch it run</div>
+          <h2>Prefer to watch? Here's the walkthrough.</h2>
+          <p>A full pass through installing the CLI and running it against a real project.</p>
+        </div>
+        <VideoEmbed videoId="-Vd3DJZWKEE" start={73} title="make-folder-txt video guide" />
       </section>
 
       <div className="perforation" />
