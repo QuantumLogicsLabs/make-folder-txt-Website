@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ❓ Ask a question
+    url: https://github.com/REPLACE_WITH_OWNER/make-folder-txt/discussions
+    about: For "how do I…" questions that aren't a bug or a feature request
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/REPLACE_WITH_OWNER/make-folder-txt/security/advisories/new
+    about: Please don't open a public issue for security reports — see SECURITY.md
